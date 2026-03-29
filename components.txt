@@ -1,0 +1,6 @@
+Arduino Uno
+ACS712 Current Sensor
+Voltage Sensor Module
+Breadboard
+Jumper wires
+USB cable
